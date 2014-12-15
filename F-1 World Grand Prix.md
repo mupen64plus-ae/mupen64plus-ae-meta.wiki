@@ -1,0 +1,22 @@
+![](http://paulscode.com/downloads/Mupen64Plus-AE/CoverArt/F_1_World_Grand_Prix.png)
+
+## Recommended Settings
+
+## Known Issues
+
+## Known Versions
+
+- `F-1 World Grand Prix (E) [!]  9FBE3363DA6C146EF2E29605BCA834FF`
+- `F-1 World Grand Prix (E) [h1C]  08B8942E977A81CAF81DAC2237E1AA65`
+- `F-1 World Grand Prix (F) [!]  35F6C42D5A9284688284C24250F4D6BE`
+- `F-1 World Grand Prix (G) [!]  A8C78454C70BD73375AAF69C4078D5DA`
+- `F-1 World Grand Prix (G) [b1]  AA15FA62A776917E594A17B49BBC6980`
+- `F-1 World Grand Prix (G) [b1][o1]  43115145F2DC0F3D0C6091D05CB9FA52`
+- `F-1 World Grand Prix (G) [h1C]  38B0DB4916328672ED592759FFB1F09C`
+- `F-1 World Grand Prix (G) [o1]  3CEE1895A80005940887C9830B09DDE6`
+- `F-1 World Grand Prix (G) [o1][h1C]  6E5858A47CB42F9B1CB26042BA229EF6`
+- `F-1 World Grand Prix (J) [!]  F248F0AAE609111BA9DFF9FD7AFBC485`
+- `F-1 World Grand Prix (J) [h1C]  7DFE40E387971269F38FE3CBE803567A`
+- `F-1 World Grand Prix (U) [!]  A81B1DE864DF3F4BB0903760BE673F21`
+- `F-1 World Grand Prix (U) [h1C]  4E450DD2899FE7434110E30E19DD10A2`
+- `F-1 World Grand Prix (U) [h2C]  05426547E5AD9DBF88CF0A401032079D`

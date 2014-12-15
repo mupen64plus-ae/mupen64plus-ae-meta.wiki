@@ -1,0 +1,22 @@
+![](http://paulscode.com/downloads/Mupen64Plus-AE/CoverArt/Pokemon_Snap.png)
+
+## Recommended Settings
+
+## Known Issues
+
+## Known Versions
+
+- `Pokemon Snap (A) [!]  E5A0CA3DC54B38EA7FCD927E3CFFAD3B`
+- `Pokemon Snap (A) [f1] (GameShark)  A88FCF3FF00F21D3CEC44D2E0FAAAAD8`
+- `Pokemon Snap (E) [!]  F2A8106403D2BF9350BFEAB08689D54A`
+- `Pokemon Snap (F) [!]  E9028F9CCC307806695DD81742D05D5D`
+- `Pokemon Snap (F) [b1]  5FA70A63E352EA804607999674381749`
+- `Pokemon Snap (G) [!]  144B8906DC40534CFBEF6D7B994A982B`
+- `Pokemon Snap (I) [!]  D0453459095F69BE36D675D8F743069B`
+- `Pokemon Snap (S) [!]  A45D7115BE5A06FD1567F9F913C3BDF8`
+- `Pokemon Snap (U) [!]  FC3C9329B7CDD67CF7650ABF63B9A580`
+- `Pokemon Snap (U) [f1] (Save)  E3D4F75C24DA0521488E704812259A46`
+- `Pokemon Snap (U) [f2] (Save-PAL)  373FBBF4B909E7C8A3AAB3DD80DEBD11`
+- `Pokemon Snap (U) [f3]  53A5D74FA55E378ADA84AF9B0ED2B728`
+- `Pokemon Snap (U) [f3] (GameShark)  BCB210A6A3DCA9A653F836E2957BD6DC`
+- `Pokemon Snap (U) [T+Spa]  CCA6F7593302D46ADA66C991C976DA2D`

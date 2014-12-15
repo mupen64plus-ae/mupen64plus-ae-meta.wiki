@@ -1,0 +1,20 @@
+![](http://paulscode.com/downloads/Mupen64Plus-AE/CoverArt/Cruisn_World.png)
+
+## Recommended Settings
+
+## Known Issues
+
+## Known Versions
+
+- `Cruis'n World (E) [!]  AF950A1B6C460D7FC3E78375D35047EF`
+- `Cruis'n World (E) [b1]  626478CC0790B1452045A3D853B46C18`
+- `Cruis'n World (E) [b2]  942A09966EC752A5EE81D042AF11D4BB`
+- `Cruis'n World (E) [f1]  B22A6E184CB0657882CB4D6A81534254`
+- `Cruis'n World (E) [f2]  0BD71426A0240CA4D871A8F54B7761F0`
+- `Cruis'n World (E) [f3] (NTSC)  12CE267F5D538C2959BDEBA5E87BDE79`
+- `Cruis'n World (U) [!]  AADA4CBD938E58A447B399A1D46F03E6`
+- `Cruis'n World (U) [b1]  B97C963235635672CBEAB35154DFDFA2`
+- `Cruis'n World (U) [b2]  82C6213EF921BF2805B3CA7CA4F08BFB`
+- `Cruis'n World (U) [b3]  63DA3150AC7B603187DE3951A3270F6E`
+- `Cruis'n World (U) [f1]  4BCDE237F4A390A564369696D0579760`
+- `Cruis'n World (U) [o1]  AD4A781024E29F4A735CB4B87F2D59DB`

@@ -1,0 +1,22 @@
+![](http://paulscode.com/downloads/Mupen64Plus-AE/CoverArt/Banjo_Kazooie.png)
+
+## Recommended Settings
+
+## Known Issues
+
+## Known Versions
+
+- `Banjo-Kazooie (E) (M3) [!]  06A43BACF5C0687F596DF9B018CA6D7F`
+- `Banjo-Kazooie (E) (M3) [f1]  5FC8116DAFDEC73DE9C5CCC2D8E14B4F`
+- `Banjo-Kazooie (E) (M3) [f2]  F81C314B04CEE9DC92FD4D50811F6FBB`
+- `Banjo-Kazooie (U) (V1.0) [!]  B29599651A13F681C9923D69354BF4A3`
+- `Banjo-Kazooie (U) (V1.0) [b1]  8E870036E7A40BA42803C333A412EFE7`
+- `Banjo-Kazooie (U) (V1.0) [b2]  63609225DA40E2BAEC425F4AEB365330`
+- `Banjo-Kazooie (U) (V1.0) [b3]  880BB39F8B31C087D66F7193D3528EFE`
+- `Banjo-Kazooie (U) (V1.0) [b4]  6E3FBAF95C79A3668B6A9211F1372216`
+- `Banjo-Kazooie (U) (V1.0) [b5]  508B2D76887E3FE169B60B6CF70E6DBA`
+- `Banjo-Kazooie (U) (V1.0) [b6]  4782CA6F893AA03F701D6EDA7552711B`
+- `Banjo-Kazooie (U) (V1.0) [b7]  B6BC123E51AE5C3190BCA41CFC1D637F`
+- `Banjo-Kazooie (U) (V1.0) [f1]  F9E8FEF0005E26720EB0D0FDFAB7A859`
+- `Banjo-Kazooie (U) (V1.0) [t1]  7173250DC66CA58024C1C4D27B0F8720`
+- `Banjo-Kazooie (U) (V1.1) [!]  B11F476D4BC8E039355241E871DC08CF`
