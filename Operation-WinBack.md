@@ -1,4 +1,4 @@
-![](http://paulscode.com/downloads/Mupen64Plus-AE/CoverArt/Operation_WinBack.png)
+![](http://paulscode.com/downloads/Mupen64Plus-AE/CoverArt/WinBack_Covert_Operations.png)
 
 ## Recommended Settings
 
