@@ -3,6 +3,7 @@
 ## Recommended Settings
 
 ## Known Issues
+Glide 64 doesn't rendor left half of the screen when there is input during a race.
 
 ## Known Versions
 
