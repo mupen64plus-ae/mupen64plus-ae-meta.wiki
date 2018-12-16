@@ -4,6 +4,8 @@
 
 ## Known Issues
 
+- Game freezes when trying to start a race
+
 ## Known Versions
 
 - `Micro Machines 64 Turbo (E) (M5) [!]  9A8465E302263D635557A14AA197FE3C`
