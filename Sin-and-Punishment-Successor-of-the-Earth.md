@@ -5,3 +5,5 @@ Needs to have on interpreter on for game to start up
 Crashes on Dynamic recompiler
 ## Known Versions
 Sin and Punishment - Successor of the Earth (U) [!] A0657BC99E169153FD46AECCFD748F3
+## Known facts abount this ver
+this is 100% english patch for Tsumi to Batsu - Hoshi no Keishousha (Japan)
