@@ -1,0 +1,11 @@
+Notes
+the named The Legend of Zelda Ocarina of Time Master Quest is game n64 patch and ending crash fix for U GC ver of the game
+
+Recommended Settings
+
+Known Issues
+
+Known Versions
+
+The Legend of Zelda Ocarina of Time Master Quest D2162A668234C211f690D6E5967C0C2F
+The Legend of Zelda Ocarina of Time Master Quest B1FFCCBF939769ECEFA1BF46E6A9090D
