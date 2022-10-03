@@ -1,5 +1,8 @@
 ![](http://paulscode.com/downloads/Mupen64Plus-AE/CoverArt/Legend_of_Zelda_The_Ocarina_of_Time_Master_Quest.png)
 
+## Notes
+the named The Legend of Zelda Ocarina of Time Master Quest is game n64 patch and ending crash fix for U GC ver of the game
+
 ## Recommended Settings
 
 ## Known Issues
@@ -15,3 +18,4 @@
 - `Legend of Zelda, The - Ocarina of Time - Master Quest (U) (Debug Version) [f1]  26A1616667EEC82288534C47B6927D45`
 - `Legend of Zelda, The - Ocarina of Time - Master Quest (U) (Debug Version) [f2]  8AD8D24EA38B68DFAB154C2585FB550C`
 - `Legend of Zelda, The - Ocarina of Time - Master Quest (U) (GC) [!]  DA35577FE54579F6A266931CC75F512D`
+- `The Legend of Zelda Ocarina of Time Master Quest B1FFCCBF939769ECEFA1BF46E6A9090D`
