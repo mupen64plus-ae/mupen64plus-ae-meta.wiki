@@ -1,4 +1,4 @@
-
+![](http://paulscode.com/downloads/Mupen64Plus-AE/CoverArt/Super_Mario_64.png)
 
 ## Recommended Settings
 
