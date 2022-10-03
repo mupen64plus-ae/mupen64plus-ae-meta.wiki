@@ -3,7 +3,7 @@
 ## Recommended Settings
 
 ## Known Issues
-
+None
 ## Known Versions
 
 - `Super Mario 64 (E) (M3) [!]  45676429EF6B90E65B517129B700308E`
