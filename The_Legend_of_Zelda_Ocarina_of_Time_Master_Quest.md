@@ -13,3 +13,4 @@ the named The Legend of Zelda Ocarina of Time Master Quest is game n64 patch and
 - `Legend of Zelda, The - Ocarina of Time - Master Quest (U) (GC) [!]  D2162A668234C211f690D6E5967C0C2F`
 - `Legend of Zelda, The - Ocarina of Time - Master Quest (U) (GC) [!]  B1FFCCBF939769ECEFA1BF46E6A9090D`
 - `The Legend of Zelda Ocarina of Time Master Quest  B1FFCCBF939769ECEFA1BF46E6A9090D`
+- `The Legend of Zelda Ocarina of Time Master Quest  D2162A668234C211f690D6E5967C0C2F`
