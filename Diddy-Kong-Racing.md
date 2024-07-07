@@ -3,6 +3,8 @@
 ## Recommended Settings
 
 ## Known Issues
+### Boulder Canyon
+- Dynamically-changing music does not take effect throughout a lap, only the first of the three segments of the song loops continuously.  This occurs regardless of emulation profile.
 
 ## Known Versions
 
